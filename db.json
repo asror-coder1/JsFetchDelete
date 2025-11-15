@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": "0b0b",
+      "title": "Imack",
+      "price": "1000",
+      "stock": "12"
+    },
+    {
+      "id": "6d21",
+      "title": "Samsung",
+      "price": "2000",
+      "stock": "30"
+    },
+    {
+      "id": "9b08",
+      "title": "Imack",
+      "price": "2000",
+      "stock": "4"
+    },
+    {
+      "id": "9235",
+      "title": "Redmi",
+      "price": "300",
+      "stock": "10"
+    }
+  ]
+}
